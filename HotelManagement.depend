@@ -1,0 +1,50 @@
+# depslib dependency file v1.0
+1764782230 source:d:\c\c-project\check_in.c
+	"hotel.h"
+
+1764785545 d:\c\c-project\hotel.h
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+
+1764781991 source:d:\c\c-project\check_out.c
+	"hotel.h"
+
+1764781913 source:d:\c\c-project\database.c
+	"hotel.h"
+
+1764781955 source:d:\c\c-project\guest_menu.c
+	"hotel.h"
+
+1764781972 source:d:\c\c-project\housekeeper_menu.c
+	"hotel.h"
+
+1764785586 source:d:\c\c-project\login.c
+	"hotel.h"
+
+1764785598 source:d:\c\c-project\main.c
+	"hotel.h"
+
+1764782020 source:d:\c\c-project\owner_menu.c
+	"hotel.h"
+
+1764782240 source:d:\c\c-project\search_customer.c
+	"hotel.h"
+
+1764781964 source:d:\c\c-project\update_cleaning.c
+	"hotel.h"
+
+1764781925 source:d:\c\c-project\utils.c
+	"hotel.h"
+	<stdio.h>
+	<stdlib.h>
+
+1764782247 source:d:\c\c-project\view_earnings.c
+	"hotel.h"
+
+1764782216 source:d:\c\c-project\view_rooms.c
+	"hotel.h"
+
+1764785529 source:d:\c\c-project\staff_menu.c
+	"hotel.h"
+
